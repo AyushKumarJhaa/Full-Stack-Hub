@@ -131,11 +131,11 @@ export const Tabs = ({ value, onValueChange, children }: { value: string, onValu
   })}</div>;
 };
 
-export const TabsList = ({ children, className }: { children: React.ReactNode, className?: string, currentValue?: string, onValueChange?: (v: string) => void }) => (
+export const TabsList = ({ children, className, currentValue, onValueChange }: { children: React.ReactNode, className?: string, currentValue?: string, onValueChange?: (v: string) => void }) => (
   <div className={cn("inline-flex h-12 items-center justify-center rounded-xl bg-secondary/50 p-1 text-muted-foreground", className)}>
     {React.Children.map(children, child => {
       if (React.isValidElement(child)) {
-        return React.cloneElement(child as React.ReactElement<any>, { currentValue: arguments[0]?.currentValue, onValueChange: arguments[0]?.onValueChange });
+        return React.cloneElement(child as React.ReactElement<any>, { currentValue, onValueChange });
       }
       return child;
     })}
