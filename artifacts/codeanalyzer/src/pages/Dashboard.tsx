@@ -4,7 +4,7 @@ import { Sidebar } from "@/components/layout/Sidebar";
 import { Card, CardContent, CardHeader, CardTitle, Button, Badge } from "@/components/ui/core";
 import { formatScore, getScoreColor } from "@/lib/utils";
 import { Link } from "wouter";
-import { Plus, UploadCloud, FileText, ShieldAlert, Activity, Code2, AlertTriangle } from "lucide-react";
+import { Plus, UploadCloud, FileText, ShieldAlert, Activity, Code2, AlertTriangle, FolderGit2 } from "lucide-react";
 import { motion } from "framer-motion";
 import { format } from "date-fns";
 
@@ -174,5 +174,3 @@ export default function Dashboard() {
     </div>
   );
 }
-
-import { FolderGit2 } from "lucide-react";

@@ -5,6 +5,7 @@ import { useAuth } from "@/hooks/use-auth";
 import { Button, Card, Input } from "@/components/ui/core";
 import { Code2, ArrowRight } from "lucide-react";
 import { useToast } from "@/hooks/use-toast";
+import { motion } from "framer-motion";
 
 export default function Login() {
   const [email, setEmail] = useState("");
@@ -37,7 +38,7 @@ export default function Login() {
     <div className="min-h-screen flex items-center justify-center p-4 relative overflow-hidden bg-background">
       <div className="absolute inset-0 w-full h-full bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-primary/20 via-background to-background pointer-events-none" />
       
-      <motion-div className="w-full max-w-md relative z-10">
+      <motion.div initial={{ opacity: 0, scale: 0.95 }} animate={{ opacity: 1, scale: 1 }} className="w-full max-w-md relative z-10">
         <div className="text-center mb-8">
           <Link href="/" className="inline-flex items-center justify-center w-16 h-16 rounded-2xl bg-white/5 border border-white/10 mb-6 cursor-pointer hover:border-primary/50 transition-colors">
             <Code2 className="w-8 h-8 text-primary" />
@@ -88,12 +89,7 @@ export default function Login() {
             </Link>
           </div>
         </Card>
-      </motion-div>
+      </motion.div>
     </div>
   );
 }
-
-// Simple motion div wrapper to avoid importing framer-motion here if not strictly needed, 
-// but we listed it in requirements so we can use it.
-import { motion } from "framer-motion";
-const motion_div = motion.div;

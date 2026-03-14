@@ -5,7 +5,7 @@ import { Sidebar } from "@/components/layout/Sidebar";
 import { Card, CardContent, CardHeader, CardTitle, Button, Badge } from "@/components/ui/core";
 import { getScoreColor, getSeverityColor } from "@/lib/utils";
 import { PieChart, Pie, Cell, ResponsiveContainer } from "recharts";
-import { ShieldAlert, AlertCircle, CheckCircle2, MessageSquare, Download, Code2, Info } from "lucide-react";
+import { ShieldAlert, AlertCircle, CheckCircle2, MessageSquare, Download, Code2, Info, Activity } from "lucide-react";
 import { Link } from "wouter";
 import { motion } from "framer-motion";
 
