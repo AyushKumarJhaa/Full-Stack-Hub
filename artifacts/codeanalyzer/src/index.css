@@ -1,0 +1,104 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: 'Inter', sans-serif;
+  --font-display: 'Outfit', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+
+  --color-background: hsl(240 25% 4%);
+  --color-foreground: hsl(210 40% 98%);
+  
+  --color-card: hsl(240 20% 7%);
+  --color-card-foreground: hsl(210 40% 98%);
+  
+  --color-popover: hsl(240 20% 7%);
+  --color-popover-foreground: hsl(210 40% 98%);
+  
+  --color-primary: hsl(262 83% 65%);
+  --color-primary-foreground: hsl(210 40% 98%);
+  
+  --color-secondary: hsl(240 15% 15%);
+  --color-secondary-foreground: hsl(210 40% 98%);
+  
+  --color-muted: hsl(240 15% 12%);
+  --color-muted-foreground: hsl(240 10% 65%);
+  
+  --color-accent: hsl(290 80% 60%);
+  --color-accent-foreground: hsl(210 40% 98%);
+  
+  --color-destructive: hsl(0 84% 60%);
+  --color-destructive-foreground: hsl(210 40% 98%);
+  
+  --color-warning: hsl(40 90% 55%);
+  --color-warning-foreground: hsl(240 25% 4%);
+
+  --color-success: hsl(150 80% 45%);
+  --color-success-foreground: hsl(240 25% 4%);
+  
+  --color-border: hsl(240 20% 15%);
+  --color-input: hsl(240 20% 12%);
+  --color-ring: hsl(262 83% 65%);
+
+  --radius-sm: 0.25rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+  --radius-xl: 1rem;
+  --radius-2xl: 1.5rem;
+}
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+  
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply font-sans antialiased bg-background text-foreground;
+    background-image: 
+      radial-gradient(circle at 15% 50%, rgba(139, 92, 246, 0.08), transparent 25%),
+      radial-gradient(circle at 85% 30%, rgba(217, 70, 239, 0.05), transparent 25%);
+    background-attachment: fixed;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display tracking-tight;
+  }
+
+  /* Custom Scrollbar for Hacker Aesthetic */
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    background: hsl(240 25% 4%);
+  }
+  ::-webkit-scrollbar-thumb {
+    background: hsl(240 20% 15%);
+    border-radius: 4px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: hsl(262 83% 65% / 0.5);
+  }
+}
+
+@layer utilities {
+  .glass-panel {
+    @apply bg-card/60 backdrop-blur-xl border border-white/5 shadow-2xl;
+  }
+  
+  .neon-text {
+    @apply text-transparent bg-clip-text bg-gradient-to-r from-primary to-accent;
+  }
+
+  .neon-glow {
+    box-shadow: 0 0 20px -5px hsl(var(--primary) / 0.5);
+  }
+
+  .animate-pulse-slow {
+    animation: pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  }
+}

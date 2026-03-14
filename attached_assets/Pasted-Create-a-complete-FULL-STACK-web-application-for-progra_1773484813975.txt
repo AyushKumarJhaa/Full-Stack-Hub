@@ -1,0 +1,155 @@
+Create a complete FULL-STACK web application for programmers that analyzes their code quality, detects errors, and identifies security vulnerabilities.
+
+The platform should act like an AI-powered code review assistant that helps developers understand how good their code is and how to improve it.
+
+Design Requirements:
+- Theme color: Black and Purple (modern cyber/AI aesthetic)
+- UI: clean, modern, interactive
+- Responsive design for desktop and mobile
+- Smooth animations and interactive user experience
+- Dark mode interface
+- Use syntax highlighting and developer-friendly UI
+
+Tech Stack:
+Frontend: React / Next.js
+Backend: Node.js with Express
+Database: MongoDB
+Authentication: JWT
+File parsing and code analysis tools
+Syntax highlighting: Prism.js or Monaco Editor
+AI integration for suggestions
+
+Pages and Features:
+
+1. Homepage
+- Modern landing page
+- Description of the platform
+- "Analyze Your Code" button
+- Features section
+- Security analysis explanation
+- AI assistant explanation
+
+2. User Authentication
+- Login page (User ID + Password)
+- Sign Up page
+- Secure authentication using JWT
+- Password encryption
+- User dashboard after login
+
+3. Dashboard
+After login the user should see:
+- Upload Code
+- Previous Reports
+- AI Assistant
+- CI/CD Status
+- Code Quality Score
+
+4. Code Upload and Analysis
+Allow users to upload:
+- Single file
+- Entire folder
+- GitHub Repository URL
+- Website URL
+
+The system should:
+- Read the code
+- Detect syntax errors
+- Detect logical errors
+- Identify security vulnerabilities
+- Identify bad coding practices
+- Provide improvement suggestions
+
+Output should include:
+- Code Quality Score
+- Error list
+- Security risk warnings
+- Optimization suggestions
+- Explanation of why it fails
+
+5. File Viewer
+- Integrated code viewer
+- Syntax highlighting
+- Line numbers
+- Highlight problematic lines
+- Show error messages beside the code
+- Allow navigation through files
+
+6. AI Assistant Panel
+Create a panel similar to ChatGPT where users can:
+- Ask coding questions
+- Ask about detected errors
+- Ask how to fix code
+- Ask for optimization suggestions
+
+The AI assistant should:
+- Understand uploaded code context
+- Provide explanations
+- Suggest fixes
+
+7. Security Scanner
+Detect issues like:
+- SQL Injection risks
+- XSS vulnerabilities
+- Hardcoded secrets
+- Unsafe API usage
+- Insecure authentication
+- Dependency vulnerabilities
+
+8. CI/CD Integration
+Include a section showing:
+- Build status
+- Test results
+- Deployment readiness
+- Code quality checks
+
+Simulate CI/CD pipeline using:
+- GitHub Actions integration
+- Code quality checks
+
+9. Reports
+Generate downloadable reports including:
+- Code quality score
+- Security vulnerabilities
+- Suggested fixes
+- Performance issues
+
+10. Admin / Backend Features
+- Store uploaded projects
+- Store reports
+- User history
+- Manage AI requests
+
+11. Additional Features
+- Drag and drop file upload
+- Progress indicators
+- Code comparison (before/after fixes)
+- Export report as PDF
+- Project history
+- Search through reports
+
+12. UI Elements
+Use:
+- Purple neon highlights
+- Dark black background
+- Interactive cards
+- Code blocks
+- Developer themed icons
+- Animated loading indicators
+
+13. Folder Structure
+Generate a clear professional folder structure for:
+- frontend
+- backend
+- API routes
+- components
+- services
+
+14. Include
+- Setup instructions
+- README
+- Environment variables example
+- Package.json files
+- Comments in code explaining functionality
+
+Goal:
+Create a fully functional developer tool that acts as an AI-powered code analyzer and security checker.

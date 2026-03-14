@@ -1,0 +1,23 @@
+packages:
+  "framer-motion": "For fluid page transitions, staggered list reveals, and micro-interactions"
+  "recharts": "For rendering code quality gauges and analysis history charts"
+  "react-syntax-highlighter": "For rendering code snippets with beautiful syntax highlighting in analysis and AI chat"
+  "date-fns": "For formatting analysis timestamps"
+  "clsx": "Utility for constructing className strings conditionally"
+  "tailwind-merge": "Utility to efficiently merge Tailwind CSS classes"
+
+images:
+  - path: "artifacts/codeanalyzer/public/images/hero-bg.png"
+    description: "Dark cyber background with a glowing neon purple wireframe grid fading into deep black abyss, subtle light leaks"
+    aspect_ratio: "16:9"
+  - path: "artifacts/codeanalyzer/public/images/logo.png"
+    description: "Minimalist glowing neon purple brackets and a stylized brain symbol on a completely transparent background"
+    aspect_ratio: "1:1"
+  - path: "artifacts/codeanalyzer/public/images/ai-avatar.png"
+    description: "Abstract glowing orb of purple and fuchsia energy, digital neural network feel, dark background"
+    aspect_ratio: "1:1"
+
+notes:
+  - "Using the pre-generated API hooks from @workspace/api-client-react"
+  - "Authentication token is stored in localStorage as 'ca_token' and attached to requests via the generated hooks' request options"
+  - "Relying on lucide-react for icons (already in base stack)"
